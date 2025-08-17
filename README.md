@@ -1,36 +1,191 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ashish Personal Website
 
-## Getting Started
+A modern, responsive personal website built with Next.js, TypeScript, and Tailwind CSS. Features dark/light mode, smooth animations, and SEO optimization.
 
-First, run the development server:
+## 🚀 Features
+
+- **Modern Design**: Clean, professional design with smooth animations
+- **Dark/Light Mode**: Toggle between dark and light themes
+- **Responsive**: Fully responsive on all screen sizes
+- **SEO Optimized**: Meta tags, Open Graph, and structured data
+- **Performance**: Optimized for fast load times
+- **Accessibility**: ARIA labels and semantic HTML
+- **Animations**: Smooth scroll animations with Framer Motion
+
+## 📋 Pages
+
+- **Home**: Introduction, recent projects, and recent blog posts
+- **Projects**: Timeline view of all projects with alternating layout
+- **Blogs**: Modern technical blog layout with categories
+
+## 🛠️ Tech Stack
+
+- **Frontend**: Next.js 15, TypeScript, Tailwind CSS
+- **UI Components**: shadcn/ui, Radix UI
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Theme**: next-themes
+- **Styling**: Tailwind CSS with custom animations
+
+## 📁 Project Structure
+
+```
+src/
+├── app/                    # Next.js app directory
+│   ├── layout.tsx         # Root layout with theme provider
+│   ├── page.tsx           # Home page
+│   ├── projects/          # Projects page
+│   └── blogs/             # Blogs page
+├── components/            # Reusable components
+│   ├── ui/               # shadcn/ui components
+│   ├── navbar.tsx        # Navigation component
+│   ├── footer.tsx        # Footer component
+│   ├── theme-toggle.tsx  # Theme toggle component
+│   └── theme-provider.tsx # Theme provider
+├── data/                 # Static data
+│   ├── projects.json     # Project data
+│   └── blogs.json        # Blog data
+└── lib/                  # Utility functions
+    └── utils.ts          # Utility functions
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone <repository-url>
+cd my-website
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## 📝 Customization
 
-To learn more about Next.js, take a look at the following resources:
+### Adding Projects
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Edit `src/data/projects.json` to add or modify projects:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```json
+{
+  "id": 1,
+  "title": "Project Title",
+  "description": "Project description",
+  "image": "/project-image.jpg",
+  "techStack": ["React", "TypeScript", "Tailwind"],
+  "githubUrl": "https://github.com/username/project",
+  "liveUrl": "https://project-demo.com",
+  "createdAt": "2024-01-15",
+  "category": "Web Development"
+}
+```
 
-## Deploy on Vercel
+### Adding Blog Posts
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Edit `src/data/blogs.json` to add or modify blog posts:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```json
+{
+  "id": 1,
+  "title": "Blog Post Title",
+  "description": "Blog post description",
+  "url": "https://blog.example.com/post",
+  "publishedAt": "2024-01-20",
+  "readTime": "5 min read",
+  "category": "Technology"
+}
+```
+
+### Customizing Colors and Theme
+
+Edit `src/app/globals.css` to customize the color scheme and theme variables.
+
+## 🎨 Design System
+
+The website uses a consistent design system with:
+
+- **Colors**: Blue primary, gray neutrals, yellow accent
+- **Typography**: Poppins (primary), Inter (fallback)
+- **Spacing**: Consistent spacing scale
+- **Components**: Reusable UI components
+- **Animations**: Smooth transitions and micro-interactions
+
+## 📱 Responsive Design
+
+The website is fully responsive with breakpoints:
+
+- Mobile: < 768px
+- Tablet: 768px - 1024px
+- Desktop: > 1024px
+
+## 🔧 Configuration
+
+### Environment Variables
+
+Create a `.env.local` file for environment variables:
+
+```env
+NEXT_PUBLIC_SITE_URL=https://your-domain.com
+```
+
+### SEO Configuration
+
+Update metadata in `src/app/layout.tsx` and individual pages for SEO optimization.
+
+## 🚀 Deployment
+
+### Vercel (Recommended)
+
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Deploy automatically
+
+### Other Platforms
+
+The website can be deployed to any platform that supports Next.js:
+
+- Netlify
+- Railway
+- DigitalOcean App Platform
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## 📞 Support
+
+If you have any questions or need help, feel free to reach out or buy me a coffee! ☕
+
+---
+
+Made with ❤️ by Ashish

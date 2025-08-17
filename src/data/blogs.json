@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Building a Modern Personal Website with Next.js",
+    "description": "Learn how to create a professional personal website using Next.js, TypeScript, and Tailwind CSS with modern design patterns and best practices.",
+    "url": "https://blog.ashish.dev/building-modern-personal-website",
+    "publishedAt": "2024-01-20",
+    "readTime": "8 min read",
+    "category": "Web Development"
+  },
+  {
+    "id": 2,
+    "title": "The Future of Web Development: What's Next?",
+    "description": "Exploring emerging trends in web development, from AI-powered tools to new frameworks and the evolution of the developer experience.",
+    "url": "https://blog.ashish.dev/future-web-development",
+    "publishedAt": "2024-01-15",
+    "readTime": "12 min read",
+    "category": "Technology"
+  },
+  {
+    "id": 3,
+    "title": "Optimizing React Performance: A Comprehensive Guide",
+    "description": "Deep dive into React performance optimization techniques, including memoization, code splitting, and bundle optimization strategies.",
+    "url": "https://blog.ashish.dev/react-performance-guide",
+    "publishedAt": "2024-01-10",
+    "readTime": "15 min read",
+    "category": "React"
+  },
+  {
+    "id": 4,
+    "title": "TypeScript Best Practices for Large-Scale Applications",
+    "description": "Essential TypeScript patterns and practices for building maintainable, scalable applications with proper type safety.",
+    "url": "https://blog.ashish.dev/typescript-best-practices",
+    "publishedAt": "2024-01-05",
+    "readTime": "10 min read",
+    "category": "TypeScript"
+  },
+  {
+    "id": 5,
+    "title": "Designing for Accessibility: Beyond the Basics",
+    "description": "Advanced accessibility techniques and considerations for creating inclusive web experiences that work for everyone.",
+    "url": "https://blog.ashish.dev/accessibility-beyond-basics",
+    "publishedAt": "2023-12-28",
+    "readTime": "14 min read",
+    "category": "Accessibility"
+  }
+]

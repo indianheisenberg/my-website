@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "Personal Website",
+    "description": "A modern, responsive personal website built with Next.js, TypeScript, and Tailwind CSS. Features dark/light mode, smooth animations, and SEO optimization.",
+    "image": "/projects/personal-website.png",
+    "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    "githubUrl": "https://github.com/indianheisenberg/my-portfolio",
+    "liveUrl": "https://ashishagrawal.site",
+    "createdAt": "2025-08-17",
+    "category": "Web Development"
+  },
+  {
+    "id": 2,
+    "title": "Reticketed",
+    "description": "A full-stack ticket reselling platform with support for buying and selling tickets. Features include posting tickets, filtering, and searching, dashboard, etc.",
+    "image": "/projects/reticketed.png",
+    "techStack": ["React", "Node.js", "MongoDB", "Stripe", "Redux"],
+    "githubUrl": "https://github.com/indianheisenberg/reticketed",
+    "liveUrl": "https://reticketed.com",
+    "createdAt": "2025-05-20",
+    "category": "Full Stack"
+  },
+  {
+    "id": 3,
+    "title": "Pinksliphire",
+    "description": "A platform for laidoff engineers to find jobs and connect with recruiters. Features include job posting, searching, and applying.",
+    "image": "/projects/pinksliphire.png",
+    "techStack": ["Angular", "Firebase", "Tailwind CSS"],
+    "githubUrl": "https://github.com/indianheisenberg/pinksliphire-v1",
+    "liveUrl": "https://pinksliphire-v1.web.app/",
+    "createdAt": "2024-10-10",
+    "category": "Full Stack"
+  },
+  {
+    "id": 4,
+    "title": "Merabiodata",
+    "description": "A website to create marriage biodata. Features include creating biodata, live preview, pdf download, etc.",
+    "image": "/projects/merabiodata.png",
+    "techStack": ["React", "Firebase", "Bootstrap CSS"],
+    "githubUrl": "https://github.com/indianheisenberg/merabiodata",
+    "liveUrl": "https://merabiodata-8ec2a.web.app/",
+    "createdAt": "2023-07-05",
+    "category": "Web Development"
+  },
+  {
+    "id": 5,
+    "title": "Webiknowr",
+    "description": "A full-stack webinar management platform. Features include creating and hosting webinars, manage attendees, and more.",
+    "image": "/projects/webiknowr.png",
+    "techStack": ["Next.js", "Firebase", "TypeScript"],
+    "githubUrl": "https://github.com/indianheisenberg/webiknowr",
+    "liveUrl": "https://webiknowr-4eaed.web.app/",
+    "createdAt": "2023-05-12",
+    "category": "Full Stack"
+  }
+]
